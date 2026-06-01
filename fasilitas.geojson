@@ -1,0 +1,235 @@
+{
+  "type": "FeatureCollection",
+  "generator": "overpass-turbo",
+  "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.",
+  "timestamp": "2026-05-30T03:01:00Z",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/4928170500",
+        "addr:city": "DKI Jakarta",
+        "amenity": "clinic",
+        "name": "Posyandu Parkit",
+        "source": "HOT_InAWARESurvey_2017"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.8459115,
+          -6.3245425
+        ]
+      },
+      "id": "node/4928170500"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/4965605747",
+        "addr:city": "DKI Jakarta",
+        "amenity": "clinic",
+        "name": "Posyandu Pesona",
+        "operator:type": "government",
+        "source": "HOT_InAWARESurvey_2017"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.85796,
+          -6.3346542
+        ]
+      },
+      "id": "node/4965605747"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/4965933884",
+        "addr:city": "DKI Jakarta",
+        "amenity": "clinic",
+        "name": "Posyandu Seruni",
+        "operator:type": "government",
+        "source": "HOT_InAWARESurvey_2017"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.8424759,
+          -6.3341553
+        ]
+      },
+      "id": "node/4965933884"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/4984358354",
+        "addr:city": "DKI Jakarta",
+        "amenity": "clinic",
+        "name": "Posyandu Dahlia Mekar II",
+        "operator:type": "community",
+        "source": "HOT_InAWARESurvey_2017"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.862588,
+          -6.3413045
+        ]
+      },
+      "id": "node/4984358354"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/4984358355",
+        "addr:city": "DKI Jakarta",
+        "amenity": "clinic",
+        "name": "Posyandu Melati I",
+        "operator:type": "community",
+        "source": "HOT_InAWARESurvey_2017"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.8666402,
+          -6.3328338
+        ]
+      },
+      "id": "node/4984358355"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/4984358356",
+        "addr:city": "DKI Jakarta",
+        "amenity": "clinic",
+        "name": "Posyandu Rose I",
+        "operator:type": "community",
+        "source": "HOT_InAWARESurvey_2017"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.868155,
+          -6.3501464
+        ]
+      },
+      "id": "node/4984358356"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/5004414057",
+        "addr:city": "DKI Jakarta",
+        "addr:full": "Jalan Asem",
+        "amenity": "clinic",
+        "name": "Posyandu RW 01",
+        "operator:type": "government",
+        "source": "HOT_InAWARESurvey_2017"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.8640686,
+          -6.329777
+        ]
+      },
+      "id": "node/5004414057"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/5004414058",
+        "addr:city": "DKI Jakarta",
+        "amenity": "clinic",
+        "name": "Posyandu RW 011",
+        "operator:type": "community",
+        "source": "HOT_InAWARESurvey_2017"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.8585902,
+          -6.3295124
+        ]
+      },
+      "id": "node/5004414058"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/5013704452",
+        "addr:city": "DKI Jakarta",
+        "addr:full": "Jalan Sederhana",
+        "amenity": "clinic",
+        "name": "Posyandu RW 06",
+        "operator:type": "community",
+        "source": "HOT_InAWARESurvey_2017"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.8587364,
+          -6.3109637
+        ]
+      },
+      "id": "node/5013704452"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/5025557002",
+        "addr:city": "DKI Jakarta",
+        "amenity": "clinic",
+        "name": "Posyandu Cempaka",
+        "operator:type": "community",
+        "source": "HOT_InAWARESurvey_2017"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.8456037,
+          -6.3318316
+        ]
+      },
+      "id": "node/5025557002"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11879121418",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "RSUD PASAR REBO",
+        "operator": "RSUD PASAR REBO"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.8618752,
+          -6.3033892
+        ]
+      },
+      "id": "node/11879121418"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11879139983",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "RS KESDAM JAYA CIJANTUNG",
+        "operator": "RS KESDAM JAYA CIJANTUNG"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.8589442,
+          -6.3073687
+        ]
+      },
+      "id": "node/11879139983"
+    }
+  ]
+}
